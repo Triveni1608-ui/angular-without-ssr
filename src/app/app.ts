@@ -9,4 +9,5 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('without-ssr-demo');
+  products = ['iphone', 'samsung'];
 }
